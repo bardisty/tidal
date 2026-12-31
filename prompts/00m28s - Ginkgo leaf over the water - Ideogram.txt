@@ -1,0 +1,12 @@
+{
+  "high_level_description": "Extraordinary macro live action photography of one yellow ginkgo leaf floating flat on a shallow puddle at a rainy river landing in Tokyo at blue hour. Camera a few centimeters off the wet stone, a tender cinematic shot, 100mm spherical lens.  A frame from a Japanese 35mm live action film, cinematic, natural rain-diffused dusk light, richly textured, deep neutral shadows, soft lens falloff, exquisitely realistic, no text or graphics.",
+  "compositional_deconstruction": {
+    "background": "Beyond the puddle all is utterly defocused bokeh of a dark teal steel railway bridge, a post with a single white stripe, and a few distant amber ferry lights. Pavement at the river edge. Glassy deep black reflections.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "One perfectly beautiful fan-shaped golden ginkgo leaf, highly detailed veins and wet surface, small water droplets. Completely flat on the dark water, near center just below the middle of the image, taking up one quarter of the width. A tiny droplet sits balled up at the very tip. Gentle ripples from sparse raindrops."
+      }
+    ]
+  }
+}

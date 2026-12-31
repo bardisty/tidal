@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A moving commuter train travelling at a steady speed along the Tokyo river at blue hour. Outside the windows, the riverbank buildings glide smoothly and visibly from LEFT TO RIGHT throughout this shot, already moving on the first frame. Trees and low apartment blocks on the near bank slide by a little faster than the distant towers, with soft natural lateral motion blur. Rain on the glass. A continuous view across open water. The camera rides inside the train in a seated woman's point of view. The metal window frames and the long empty dark teal seat opposite her are steady in the frame. Close focus on her left hand in a tan coat holding one slim upright phone square to camera. Plain solid pitch BLACK blank unlit glass screen the entire time, no reflections, no symbols. Her thumb rests on its left rim. Subtle natural tremble of her wrist from the ride, all four phone corners always visible and centered, no tapping. Quiet steady framing, soft blue daylight and warm skin. The moving city outside stays gently defocused. No cuts or zooms. A single photorealistic live action shot from a Japanese film.
+
+overall_soundscape: Soft steady train wheels on rails and light rain. Clean location sound only.
+
+non_diegetic_music: N/A

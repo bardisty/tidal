@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A photorealistic macro shot. Fixed camera, fixed lens. The same cracked black smartphone lies flat and absolutely motionless on the dark wet blue metal surface throughout. A young Japanese woman's slender right hand reaches slowly into view from the LOWER LEFT of the image. All we see are the tips of her graceful fingers, soft smooth youthful skin, short clean natural pale-pink nails, a few beads of water. Her outstretched index finger gently taps ONCE on the lower third of the black glass near the bottom left end of the phone at about 1.7 seconds. Her other fingers stay low, curled just at the bottom edge of frame. She lifts her index finger and the fingers slowly withdraw completely to the LOWER LEFT by the end. A single weak deliberate tender gesture. Her wrist is out of frame, she wears a wet light beige cotton trench coat. The mobile phone never moves at all. Its display remains entirely black even when touched. The star-shaped crack on the upper right stays unchanged. Cool slate-blue twilight reflected in the shards. Static framing and natural motion blur, subtle shallow focus. One uninterrupted take, no letters or graphics.
+
+overall_soundscape: A very quiet fingertip touching the glass once. No voices.
+
+non_diegetic_music: N/A

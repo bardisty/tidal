@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "An over the shoulder photograph from inside a Japanese train looking out through a single wide window at the disaster across the river. The same office tower across the street is beginning to tear itself in half. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Pull the camera back. From behind a woman INSIDE the carriage looking over her shoulder. Barely visible along the extreme LEFT dark foreground edge is an out of focus sliver of black bobbed hair, a white wireless earbud and beige trench coat collar. No face. The view is mostly the huge plate glass window with a dark rubber seal along the bottom edge, a soft reflected fluorescent light and a few crisp sparse raindrops. A huge riveted girder painted worn green diagonally spans the extreme right corner outside the glass."
+      },
+      {
+        "type": "obj",
+        "desc": "A large steel office tower with dark panes stands against the hazy, wet, cloudy backlit skyline across the water, center, just behind the bridge. At its waist a few windows are shattering with dust erupting upwards. The ground is far below us. Many small pieces of rubble flying in the backlit sky."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The identity of the tiered blue black office facade, the milk-white overcast sky with low amber light and ash, photorealism."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

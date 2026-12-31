@@ -1,0 +1,16 @@
+{
+  "high_level_description": "A quiet, candid widescreen shot from a Japanese disaster movie, the camera almost on the wet asphalt beside a curb on a narrow Tokyo side street after a downpour. Unposed realism, shot on 35mm film. Low natural contrast, subdued cold blue charcoal colors, weak warm daylight beyond the rain, deep shadows, richly detailed damp surfaces. A tense still moment. No people or graphics.",
+  "compositional_deconstruction": {
+    "background": "An empty neighborhood service lane in Tokyo. A distant pale gray glow between apartment blocks, old tiled walls with drainpipes and air conditioners, corrugated metal shutters, a dull red fabric awning, overhead cables. Ordinary, worn, slightly cluttered. Wet and hazy after a summer thunderstorm.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "An everyday charcoal gray Japanese compact SUV parked close to the curb. Wet and streaked with road grime, muted reflections on the panels, dim red tail lamp. Wheels are absolutely still. Rubber treads touch the wet road. Nobody inside. The rear wheel of the SUV looms large on the RIGHT third. Looking along the flank from very low, we see the second wheel smaller in the distance toward center. Top and back of the car cropped off at right. Plenty of empty street leading away at left. A shadowy view under the chassis. A very low tracking lens at ground height, generous expanse of bare asphalt below the tire."
+      },
+      {
+        "type": "obj",
+        "desc": "Two distinct large golden ginkgo leaves in the foreground on a dark rain-soaked street. One wet fan-shaped leaf lies on the asphalt below and slightly left of the big tire. The other leaf rests closer to the lens well to its left. Dark space all around each leaf. Filigree veins visible in the broad yellow fans. Tiny beads of water on the rough asphalt, a shallow strip of standing water along the gutter reflecting the sky. Sparse composition."
+      }
+    ]
+  }
+}

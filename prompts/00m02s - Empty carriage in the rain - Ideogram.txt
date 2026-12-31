@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A quiet establishing shot filmed inside the far end of an empty Japanese local train car on a gloomy rainy morning in central Tokyo. A long row of vacant teal bench seats. Almost monochromatic blue light. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Remove all people, passengers, papers and luggage from this train. The interior is clean and deserted. All benches completely empty."
+      },
+      {
+        "type": "obj",
+        "desc": "Rain streaks across the long row of right windows. It is still blue hour, hazy low rise Tokyo apartment buildings are barely visible through the windows. Muted cool blue sky with a thin orange line of breaking dawn. Cool white fluorescent ceiling lights on."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Camera height, the long row of windows with teal upholstery, immaculate stainless poles and door at far end of the car."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

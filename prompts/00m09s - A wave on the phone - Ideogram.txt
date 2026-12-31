@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "New live action insert from the seated passenger's eyes inside the Tokyo commuter carriage in picture 2. Her left hand in a light beige trench coat holds the phone from picture 1 in front of her. The camera now faces straight ACROSS the aisle toward the middle of the long dark teal bench on the opposite wall, looking slightly downward at her phone. A new background everywhere behind the hand. The opposite bench runs horizontally from the left edge to the right edge of the frame.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "The empty bench opposite her is seen square on, from the front. A continuous long dark teal padded backrest under a broad rectangular train window, with a matching long upholstered seat cushion and subtle vertical seams. The bench fills the lower half of the background. Above the bench, rain streaks on wide windows looking onto blue-grey river and distant misty skyline. Everything behind the phone is softly out of focus. No doors, no partitions, no other passengers, no perspective looking down the aisle."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Exactly one slim black smartphone upright in sharp focus, centered, square to camera, narrow silver rim, rounded corners. The entire phone is visible with space above and below. The phone takes up about three quarters of the frame height. Completely blank, uniform pure BLACK screen facing us, no reflections, no symbols, no writing."
+      },
+      {
+        "type": "obj",
+        "desc": "A woman's left hand naturally cups the phone from behind. Her thumb rests on the left metal edge. Fingertips curl around the right edge. Her sleeve comes in from the lower left. Her hand leaves the entire glass screen clear."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "A cinematic 35mm close-up at blue hour, soft cool daylight through rain and a subtle warm practical on the skin. Shallow depth of field. A full widescreen film frame."
+      }
+    ]
+  }
+}

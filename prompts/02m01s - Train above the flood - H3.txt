@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: The flood has struck. Violent upward wind tears the white crests off the dark choppy river. Spray and debris stream straight UP through the open steel truss and fly vertically off the TOP edge into the sky. The silver train is stranded motionless on the damaged tilted green bridge. The rail span stays tilted in the air, high on the left and caught on the right pier. The spray is ripped UPWARDS off the wet roof and the river in thin windblown veils of white mist, like spindrift in a violent updraft. Small pieces of wreckage accelerate upwards past the windows and out of the frame. The underside of the train stays clear. Rolling rough water stays high underneath. One small red emergency light pulses in a dark carriage. Still camera fixed to the opposite bank, constant framing. The shattered skyline behind is choked in gray smoke. Terrifyingly real telephoto documentary footage in overcast blue grey dusk. One continuous shot. Photoreal live action. Natural motion blur, subtle grain. No cut, no captions.
+
+overall_soundscape: An accelerating upward wind and an eerie moaning resonance in the tortured steel beams, with close wet gusts of spray and a deep continuous strained rumble. No speech. Clean location audio.
+
+non_diegetic_music: N/A

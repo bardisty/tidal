@@ -1,0 +1,16 @@
+{
+  "high_level_description": "A tight telephoto insert from a Japanese live-action disaster film. The middle of a huge rectangular Tokyo glass office tower is already torn horizontally in two across its entire width. The upper building is lifting straight up into the sky. A continuous bright open gap between the two enormous halves. Photographed from slightly below across a river, realistic long lens location footage, cool slate shadows and a touch of gold from camera right, photographic detail, no graphics.",
+  "compositional_deconstruction": {
+    "background": "Thin strips of overcast smoky sky at the left and right edges. Cloudy charcoal gray on the left, pale luminous peach late afternoon sky on the right. Warm daylight shines through the break. Hazy smaller Tokyo rooftops barely visible low at the edges.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "One broad modern rectangular office tower of dark blue gray reflective glass in straight horizontal bands, projecting thin silver aluminum floor edges between every story. A regular grid of narrow vertical mullions with faint office blinds behind glass, occasional soft office light inside. The same architecture perfectly aligned on both sides of the horizontal rupture. Both the top and base extend far outside the frame. Viewed across the left corner from below with the wide wall facing the camera on the right. A heavy dark band of destruction across the full width of the middle of the building. Three stories of twisted structural steel, shattered windows and mangled open offices."
+      },
+      {
+        "type": "obj",
+        "desc": "The upper section has been torn upwards, still hanging barely attached by a few bent vertical steel beams. Violently buckled window rows along both torn edges. Jagged remnants of the ceiling hang from the exposed underside of the top block. Hanging cables and long strips of twisted aluminum. Thousands of small sunlit fragments of glazing lifting up through the ragged gap between the floors like a sparkling veil. A dense burst of gray concrete dust billowing up on the left. Daylight shining through the broken building on the right."
+      }
+    ]
+  }
+}

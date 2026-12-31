@@ -1,0 +1,12 @@
+{
+  "high_level_description": "Intimate insert from a live action Japanese thriller at night. A black smartphone with cracked glass lies face up on a dark grey speckled linoleum train floor amidst fine shards of safety glass. The screen is off. Camera from above looking down with only a slight perspective angle, beautiful blue lighting.  Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+  "compositional_deconstruction": {
+    "background": "The rough charcoal floor of a stalled train fills the entire frame. A scattering of little glass fragments and dust, cold silver blue highlights, a subtle streak of red light at the left edge reflected from an emergency lamp.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "One slim modern black smartphone lying flat, fully in the frame, diagonally from lower left to upper right occupying the central two thirds of the image. Narrow black bezel silver rim and rounded corners. Its glass screen is off, black and completely blank with very fine crystalline spiderweb cracks radiating from the upper right corner. Faint reflected light. No text or icons."
+      }
+    ]
+  }
+}

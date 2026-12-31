@@ -1,0 +1,32 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A new angle from below of this exact woman holding on in a commuter train as a natural disaster strikes. Handheld 24 mm lens at knee level looking up. Immense tension. Widescreen frame. The train is tilted. A frame from a Japanese 35mm live action film, cinematic, natural rain-diffused dusk light, richly textured, deep neutral shadows, soft lens falloff, exquisitely realistic, no text or graphics.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "At center left she is leaning forward, one hand bracing on a vertical chrome pole, looking hard to the right in fear. Her black bob slightly lifted by the wind. Several empty ivory hanging triangle straps suspended in the air above her."
+      },
+      {
+        "type": "obj",
+        "desc": "A brilliant shaft of golden orange light through the carriage windows on the left crosses her face and silhouettes tiny floating dust specks. Interior train door with pale blue frosted glass at screen right. Deep heavy shadows in background."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "A Japanese woman in her early thirties, thoughtful face with a small mole on her left cheek, slightly messy chin-length black bob, delicate silver drop earring, white earbud and beige trench coat over a dark blouse."
+      },
+      {
+        "type": "obj",
+        "desc": "Preserve her individual face, white wireless earbud, mole, hair and wardrobe. A contemporary Tokyo train at blue hour in a rainstorm."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A locked camera on the wet asphalt of a Tokyo alley. Gravity reverses. First the two yellow ginkgo leaves lift gently off the street together. They glide straight up through the air in separate parallel paths, the nearer leaf a little ahead of the other. Their broad golden fans rock gently in the light, each with one fine stem. Both stay clearly visible as they drift up and out through the top edge of the frame. A beat after the leaves lift, the parked grey car on the right begins to rise. Its suspension extends, both tires lose contact with the road, a widening gap of daylight opens under the stationary wheels. The entire car lifts vertically as one heavy rigid body, accelerating high above the street, revealing the underside and the alley beyond. The camera and the buildings stay absolutely still. Cool grey light on wet pavement. One continuous live action shot.
+
+overall_soundscape: Small drops of water, tire rubber peeling off wet asphalt, groan of the suspension, rushing air. No voices.
+
+non_diegetic_music: N/A

@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Photograph the same train interior a fraction later as a wave reaches the right hand windows. Use identical colors, camera height and framing.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "All right windows are filled edge to edge with a menacing wall of heavy turbulent charcoal-grey water RIGHT AGAINST the glass, streaked with veins of white foam rising up the exterior surface. There is no sky or horizon visible. Dark shadow on the cabin. Cool reflected silver white light picked up on the steel pole and woman's shoulder."
+      },
+      {
+        "type": "obj",
+        "desc": "Wet window glass and trembling reflections. The nearest panes are starting to crack at one corner. Dim emergency lighting, cool shadows and a trace of warm gold on her shoulder. Real disaster movie cinematography, fine natural skin and fabric texture."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Identical hairstyle and posture of woman, back to camera gripping pole in left foreground, tan beige trench coat. Exactly the same empty longitudinal green vinyl seats, long overhead racks, silver pole, claustrophobic scale."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Low tracking close-up of a woman's feet being lifted clear of the wet floor of a Japanese commuter train by reversed gravity. A light jolt rolls through the carriage. A ripple runs through the puddle at her feet, the light shivers across the wet rubber floor and her loose black trouser cuffs flap in a rush of air. Her weight comes off both feet almost immediately. Both heels lift, and the toes release a moment later, gently, without a step. The pair of identical black leather penny loafers float bodily upward, accelerating smoothly. Their rigid soles stay almost level, their round toes angled just slightly downward. A little sideways sway as she loses her balance in midair, one ankle trailing a little lower. Several bright pinpoints of water rise up from the floor around her shoes, catching the amber sunlight. Her feet keep rising higher and her trouser hems keep fluttering right through the cut. Ground-level camera moves slowly closer in a shallow arc around the floating shoes, with a slight handheld tremor as they lift. Soft blurred seat and pole slide across the background. The shadow on the floor recedes beneath her. Continuous live action in real time. Keep both shoes fully in view.
+
+overall_soundscape: Quiet steel strain and air rushing softly in the empty carriage. No voices.
+
+non_diegetic_music: N/A

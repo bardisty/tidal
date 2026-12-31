@@ -1,0 +1,36 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "This exact shot after the flash flood, inside the overturned railway car. Add realistic water damage and wreckage. The young Japanese woman on the lower LEFT is the ONLY person here. Keep her gaze looking DOWN and RIGHT directly at her phone.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "She is soaked through. All her black hair is sopping wet in fine dark heavy strands stuck against her face and neck. Natural irregular drops of clear water beaded on her temple, cheek and jaw, fine specular highlights. Her tan trenchcoat has absorbed water in large darker patches, with wet folds, tiny wet grit on her sleeve. She is lying on a wet reflective dark surface in a derailed Japanese train. Distant out of focus emergency light. Candid cinematic movie still. Her face is unobscured and natural."
+      },
+      {
+        "type": "obj",
+        "desc": "A shallow reflective pool of cold saltwater around the young woman and cracked screen smartphone, hundreds of little pieces of clear broken safety glass embedded in tiny islands of foam, shards and wet paper on the surface. The wet black phone remains clearly visible, face up, in exactly the same position."
+      },
+      {
+        "type": "obj",
+        "desc": "Deep in the background a backlit cloud of white mist blowing through the broken windows. Torn straps, wet silver steel, cold side lighting. Dark aisle shrouded in spray. Empty dark green benches. Remove any other passengers and the red shapes."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The exact same Japanese woman, individual facial features, moles, skin texture, white earbud, short black bob, silver earring, black shirt, tan coat. Preserve the position of every part of her body, the same camera and composition, cinematic lighting, realism and lens focus."
+      },
+      {
+        "type": "obj",
+        "desc": "Keep the carriage exactly UPSIDE DOWN with green seats overhead. Keep the single black phone next to her sleeve. Phone display stays dark with cracks. Keep exact framing, her exact gaze, orientation and scale."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

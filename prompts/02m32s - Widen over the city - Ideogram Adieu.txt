@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Move the camera very far back and higher, looking across Tokyo at its destruction. Show this entire train and green truss bridge floating together in the sky above Tokyo. Pull out to see both of its torn ragged ends, suspended in midair. They are small against the sky, a quarter of the image width. Extreme cinematic wide shot.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "The entire upper half is dominated by a colossal circular totally BLACK void with the bottom arcing edge illuminated by a very thin ribbon of dazzling pale sunlight, seen through mist and curved sweeping clouds. The train hangs alone clearly outlined crossing the bright sky beneath the rim. Epic scale."
+      },
+      {
+        "type": "obj",
+        "desc": "Far below them a silver winding river cuts through a dense Japanese metropolitan landscape. Absolutely enormous clouds of earth, dark fragments of skyscrapers, recognizable streets and sheets of seawater being lifted out of Tokyo into the sky. Scattered orange embers in raging dust. Rim-lit shards suspended at all distances through smoky layers of atmosphere."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Keep the EXACT original shape and angle of the dark green steel truss bridge and the same silver Japanese commuter train with a single green stripe and dark windows nestled INSIDE it. Keep the red emergency light and broken powerlines. One connected structure. Dark and photorealistic."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

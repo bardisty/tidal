@@ -1,0 +1,24 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "An extreme closeup from across the table of the same young girl, her face softly illuminated by a smartphone. She is waiting in silence for her mother. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "The camera is closer and lower, eye level. Her face fills the right two thirds of the photograph with the soft silhouette of the black phone in the left foreground. She looks slightly down and LEFT at the device, lips closed and pressed together, her concern turned to fear. A tiny line of moisture about to spill along her lower eyelid. Same house. Quiet intimate cinema still, warm lamp in the background and a little cold blue fill from window, long lens, exquisitely natural skin textures."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The exact same Japanese girl and the yellow star hairpin, precise bob and straight bangs, her yellow jumper, the chilly warmth of home."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

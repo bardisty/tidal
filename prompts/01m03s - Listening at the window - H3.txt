@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A very intimate long take inside the rear carriage of a stranded Tokyo train. The car has stopped dead on a high bridge. The nervous young woman looks at the black smartphone she is holding, her thumb still. As a dreadful sound comes from overhead she stops breathing, eyes dart UP away from the phone towards a distant point just off to screen RIGHT. She raises her chin, eyes widen and she turns to her right to look out of the high window above her phone in growing terror. Very subtle believable restrained performance, mouth stays closed, one breath only. Reflective amber light shifts over the side of her face. Her hair is lifting weightlessly at the tips and rising ever higher. Her hand keeps the same firm steady grip on the phone at chest level. The dark phone never rotates away from her. Smooth inexorably slow optical push IN ending on a closeup of her eyes looking up to the right. Strong shallow depth of field. The train stays stationary. Fine details of the earbud and dangling earring. There is nobody else. No cuts, no talking. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: Intimate quiet room tone, subtle vibration in the walls, an abrupt structural groan in the distance echoes far away, a tiny intake of breath. No voices. No dialogue.
+
+non_diegetic_music: N/A

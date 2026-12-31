@@ -1,0 +1,12 @@
+{
+  "high_level_description": "Extreme closeup inside a tilting Tokyo train as gravity fails. A single black smartphone levitates a few inches above a woman's outstretched empty hand at the moment it slips out of her grasp, floating in the air, a beautiful impossible cinematic shot. Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+  "compositional_deconstruction": {
+    "background": "Soft out of focus teal bench and canted aisle of an empty Japanese commuter carriage at dusk with dazzling oblique amber light cutting through dusty air. Scattered papers suspended all around, weightlessness.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "One modern slim black smartphone in the center seen almost edge on with its matte black back, diagonally tilted, floating in mid air. Warm rim lighting. In the bottom left a Japanese woman's slender hand emerging from a tan trenchcoat sleeve reaches for it from far below. Visible air gap between phone and fingertips."
+      }
+    ]
+  }
+}

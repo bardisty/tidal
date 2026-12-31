@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A canted low angle of this woman in a Japanese train during an enormous tremor. The handheld camera is tilted. She is hunched over with one arm raised across her brow bracing for a terrible impact, eyes shut tight. Atmospheric, terrifying. She is unharmed. Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Loose black hair and dust billowing upward, a chrome upright pole at right, empty dark green seats slanting away, windows blazing with blinding gold light, blown paper. No other people. Her tan trenchcoat sleeve fills part of the foreground, her fingers grip the pole."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "A Japanese woman in her early thirties, thoughtful face with a small mole on her left cheek, slightly messy chin-length black bob, delicate silver drop earring, white earbud and beige trench coat over a dark blouse."
+      },
+      {
+        "type": "obj",
+        "desc": "Keep her individual features and the same hair, tiny earring, white earbud and beige coat. Live action Japanese train film at dusk."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

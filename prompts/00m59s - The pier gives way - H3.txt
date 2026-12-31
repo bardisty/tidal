@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A tight view of the end of the railway bridge as it is suddenly lifted straight UP OFF the concrete pillar. Within half a second a violent force wrenches the entire green riveted girder and black steel bearing UP into the air. All of the green metal continues rising completely out of the top of the frame. Power lines stretching tight then whipping up out of sight along with the girder. The broken jagged top of the concrete support is left exposed against the bright misty sky, rebars sticking up. The camera is bolted to the concrete, rigidly still, with the orange utility light and diagonal crack in precisely the same place. An intense updraft blasts gritty dust, small stones, cable ties and particles vertically UP like a geyser along the left side of the frame. Hard bright daylight floods the previously dark space under the bridge. Natural speed, real life structural failure, in camera physical effects. Quiet aftershock trembling in the wires. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: A very deep short metallic shudder and groan, cable under tension snaps violently, whip crack with a long bass echo from between the buildings. No voices. No dialogue.
+
+non_diegetic_music: N/A

@@ -1,0 +1,16 @@
+{
+  "high_level_description": "A beautiful candid 135mm railway photograph of a rainy twilight urban scene in Tokyo from the banks of the Sumida. A Japanese silver-and-green commuter train crosses a through-truss bridge. Wide side view low across wind-ruffled water, shooting downriver, amber-lit carriage windows luminous in the dark blue hour. Photographed on a real 35mm motion picture camera with a vintage anamorphic lens, fine soft natural grain. Almost black shadows, localized soft pools of light, high contrast with subtle halation, restrained cool slate color. A beautiful, tense frame from a contemporary live action Japanese thriller. Widescreen image fills the frame, no lettering.",
+  "compositional_deconstruction": {
+    "background": "A densely packed photoreal Tokyo urban riverside behind the train, close to the water. Hundreds of different tightly packed residential apartment buildings and skyscrapers recede into a dark rainy haze, small warm office lights and rooftop lights. An orange illuminated Tokyo Tower in the distance. Curling layers of storm clouds, buildings disappearing into the spray and rain. Whitecaps, a fierce wind on the dark choppy river stretching broken streaks of light into long reflections.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "Foreground, a large dark green riveted steel railway through-truss bridge crossing the river horizontally from left to right, diagonal girders in front of the train. Steel deck supported by weathered wet old concrete piers, one at either end. Dense fine overhead wires, poles, handrails and real electrical equipment. The railway tracks run on the LOWEST horizontal beam and the train is completely INSIDE the steel structure. A SINGLE full-sized silver stainless steel Tokyo commuter train with a dark emerald green horizontal stripe running through its entire length. Real steel doors, occupants in the train and detailed windows, some with dim warm lights. Most of the train is BEHIND the steel truss, intermittently visible through its gaps. "
+      },
+      {
+        "type": "obj",
+        "desc": "Light spills out of the train through sheets of hard rain. Busy electrical lines silhouette. The whole train crossing is horizontal across the middle of the frame. Wind blows spray across the river. The rainy skyline fills the upper frame."
+      }
+    ]
+  }
+}

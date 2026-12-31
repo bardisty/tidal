@@ -1,0 +1,32 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Reshoot this very moment as an intimate extreme close-up of her worried face, photographed from close beside the woman on an 85mm prime. She fills the entire frame from the middle of her forehead at the top down to her chin near the lower edge. Her near ear and earring at the left third and her eyes in the right half. Her face nearly in profile, turned three quarters to screen RIGHT. A photorealistic frame from the same Japanese live action feature film, exquisite optical clarity on the near eye, soft falloff, natural skin, delicate pores and individual lashes, realistic and unretouched, full bleed.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Her attention is entirely on the phone BELOW the lower right edge of the frame, out of sight. Both eyes lowered, looking down. Small crease between knitted brows. She is quietly afraid for her daughter. Lips just parted. Subtle acting. No phone or hands in the composition."
+      },
+      {
+        "type": "obj",
+        "desc": "Soft slate blue phone light from below catches her near cheek and lashes. A vivid narrow shaft of orange from off screen right grazes the far side of her face, catching the lifted ends of her hair. Shadow on her near side. Almost all the background is her dark hair and just a sliver of deeply defocused dark petrol blue train interior. No window, scenery, people, lettering or reflections behind her."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Exactly the same Japanese woman in her early thirties. Preserve the precise shape of her face, her brows, eyelids, lips and distinctive small moles on her cheek. Her short chin-length black bob swept behind the near ear. A few fine strands across her temple."
+      },
+      {
+        "type": "obj",
+        "desc": "The single white wireless stem earbud and the small delicate silver drop earring on the visible ear. The split amber and blue dusk lighting, dramatic shadows, inside the darkened train."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

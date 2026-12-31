@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 3.00 seconds into the target video, <Picture 2> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: In a single realistic shot from the far bank of a stormy Tokyo river, an immense upward force tears the left end of the green steel railway bridge straight UP from the concrete pier. At first the heavy girder strains, then the left end lifts away in one decisive smooth accelerating movement. A gap opens above the fixed left pier, a snapped black cable hangs down, spray blows up through the gap. The right end pivots on the right bank. The entire structure rotates as a single rigid object. The stopped silver two-car train is trapped inside the bridge and tilts up along with it. The same train stays completely stationary relative to each steel brace. Precise straight lines, solid steel, unlit windows and closed doors, dark central joint. A small, smooth pull back reveals the far right end of the span as it tips. The city remains upright and solid behind it. Foreground waves rush towards us and break around the piers. Behind the train rising mist catches a burst of warm light as the sky darkens. Realistic heavy physical motion and inertia. Fine detail, naturalistic Japanese live action cinema on a long lens. Continuous shot. No cuts, titles or text.
+
+overall_soundscape: Wind, grinding metal and a cable snapping. No dialogue.
+
+non_diegetic_music: N/A

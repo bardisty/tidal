@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Macro ground level photograph in motion, camera fully locked. This solitary fan-shaped yellow ginkgo leaf rests flat on the rain puddle for a moment. Raindrops fall. As gravity reverses the leaf starts to peel away from the water and then slowly, impossibly floats UP several centimeters above the ground. Drops clinging to the leaf. A clear air gap widens between the rising leaf and its sharp dark reflection in the puddle. The floating leaf trembles in the air. Beautifully natural, slow sustained levitation, stay close to the same leaf the entire shot. Bridge and lights are still and out of focus, no camera movement. One single unbroken live action 35mm film shot in a contemporary Japanese feature film. Real time photoreal movement, natural motion blur and impeccable detail.
+
+overall_soundscape: Delicate rain on still dark water, drops plip one by one, the city falls silent, a soft sound of water tension as the leaf separates from the water. Clean location sound only. No talking.
+
+non_diegetic_music: N/A

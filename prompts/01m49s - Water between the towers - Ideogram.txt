@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Rebuild this simplified motion study as a fully detailed live action photograph of a devastating tidal bore arriving up a narrow canal in Tokyo. Extraordinary realism, backlit water, long tonal range. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "All water is churning dark grey tidal river water, cold and dangerous, oily metallic ripples with natural reflected streaks of sunlight and foamy froth. Replace the distant white line by a turbulent rolling surge of dark water and dirty rolling whitewater breaking over its crest, immense scale. A turbulent billow of spray and sea mist drifts in front of the approaching wave. Three weather-beaten old cylindrical concrete mooring posts. A small red navigation lamp in a cage mounted on the nearest one on left."
+      },
+      {
+        "type": "obj",
+        "desc": "Replace every block on both sides with photo-real 1970s and modern Japanese canal-front apartment buildings with dark glass, countless balcony railings and AC units, silver electrical ducts, drying laundry lifting off balconies, shattered dark windows, rolling streaks of black smoke. Wet promenade, battered iron guardrails. No people. Storm-dark dramatic cloud light with a warm strip of pale yellow near the distant center of the image."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The composition and positions. Camera only a few metres above the water, up against the left bank, looking along the canal between tall rows of waterfront apartment buildings."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

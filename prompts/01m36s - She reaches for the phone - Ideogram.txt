@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A new moment of emotional concentration. Canted close-up in a tilted rail carriage. The same Japanese woman is gripping the same steel pole with both hands, looking DOWNWARD at something just out of reach towards the right. Breathing heavily, mouth almost closed. Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Tilted amber sunlight pouring in the windows. Warm highlights and deep cold shadows. Caught off balance in motion, hair stands up and a couple of loose papers are in mid air. No lights illuminated overhead, no lens flares. No lettering."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "A Japanese woman in her early thirties, thoughtful face with a small mole on her left cheek, slightly messy chin-length black bob, delicate silver drop earring, white earbud and beige trench coat over a dark blouse."
+      },
+      {
+        "type": "obj",
+        "desc": "Preserve her identity very closely, her individual face, earbud, silver teardrop earring, short loose bob, tan coat over black blouse."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

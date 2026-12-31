@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Absolute locked camera. Begin on the tenderest hint of a smile. A single intimate live action close-up. A Japanese woman lies on her side with her cheek just above her outstretched sleeve, her face angled down toward the cracked phone at the bottom right of the frame. Preserve the exact same very fine facial features, two small beauty marks, white earbud, silver earring, dark wet bob, damp camel trench coat. Her brown eyes keep looking directly down at the glass. The corner of her lips lifts by just a millimeter in a very small, private smile. A shallow, quiet breath. At about two seconds her eyelids ease slowly shut and stay shut, the little smile remains. Her head, chin, shoulders and arm remain in the exact same position throughout. Fine crisp eyelashes, soft natural skin texture and pores, separate strands of damp hair tucked away from her eyes. Soft warm reflected daylight on her cheek, cool natural shadows under her jaw. The camera is physically locked on a tripod and the framing does not change. No zoom. No camera movement. Almost perfectly still except for her breathing and the expression in her eyes. Background stays static, the glass and unlit phone do not move.
+
+overall_soundscape: A quiet breath. No words. No music.
+
+non_diegetic_music: N/A

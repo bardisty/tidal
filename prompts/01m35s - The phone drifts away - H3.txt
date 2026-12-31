@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Handheld closeup inside a tilted train, world losing gravity. This ONE black smartphone has just slipped loose. The phone drifts away slowly UPWARD and away from the woman's outstretched hand, turning gently end over end. Her fingers reach in vain as the black phone drifts away down the carriage. The phone and hand are always separate. The interior tilts more steeply with warm bright amber light and bits of dust suspended. The camera follows just the one phone. Shot in real time. One continuous uncut naturalistic shot from a Japanese live-action drama. Real time photorealistic movement, natural motion blur, beautiful cinematic lighting, no titles or logos.
+
+overall_soundscape: Clothing rustle and immense vibrating rumble through the train. Clean location sound only.
+
+non_diegetic_music: N/A

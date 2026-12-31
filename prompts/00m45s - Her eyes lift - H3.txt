@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 3.00 seconds into the target video, <Picture 2> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One intimate live action closeup against a perfectly still blank dark interior wall. Fixed camera, fixed exposure, entirely static backdrop. For two full seconds her head stays down, gazing worriedly at the phone just out of frame below her at screen right. She blinks once and knits her eyebrows in quiet distress. At two seconds she suddenly hears something and raises her eyes to her right, then lifts her chin a little to see. Her eyes widen and fix on one point just above and to the right of the lens, a small silent breath of fear, lips very slightly parted. Hold the final expression of alarm. Subtle realistic acting in a Japanese feature film. Warm amber rim lighting along her hair and face, cool soft shadows, constant studio lighting. A few fine black hairs at the ends of her bob float gently upwards. Her cheek moles, her white earbud and delicate silver drop earring remain visible. Natural skin texture, crisp focus on her eyes, very shallow depth of field. Only the woman's expression changes. One unbroken shot, no camera movement, no text, no dialogue.
+
+overall_soundscape: One faint intake of breath in a still room. No speech.
+
+non_diegetic_music: N/A

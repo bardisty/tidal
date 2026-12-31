@@ -1,0 +1,16 @@
+{
+  "high_level_description": "An incredibly tactile, tightly framed 85mm documentary photograph, shot from a boat looking up close at a massive, old, crumbling concrete railway bridge support in the pouring rain in Tokyo at blue hour. A glancing rusty orange light from the left just catches the edge of the rain and concrete, everything else falls away into shadow. Photographed on a real 35mm motion picture camera with a vintage anamorphic lens, fine soft natural grain. Almost black shadows, localized soft pools of light, high contrast with subtle halation, restrained cool slate color. A beautiful, tense frame from a contemporary live action Japanese thriller. Widescreen image fills the frame, no lettering.",
+  "compositional_deconstruction": {
+    "background": "Very dark shelter directly under the bridge. A narrow wedge of distant out of focus city lights and deep blue rainy sky down at lower left. Heavy rain streaks close to the lens, shallow depth of field, blurred foreground edges.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "The corner of an extremely heavy pitted concrete pier fills the bottom half and right side, its ledge slanting up towards the right, with a giant black iron bearing under the bridge. Hairline fissures and small chips in the concrete. Deep black oozing water stains, mineral deposits, old orange rust stains, wet crumbled rock. A small old orange caged lamp glows in a pool of wet darkness. A corroded iron service ladder partly cropped at far right."
+      },
+      {
+        "type": "obj",
+        "desc": "At the very top looming overhead, a giant weathered dark green steel girder with thousands of rivets in irregular clusters, grungy steel, welded bolt plates, corroded I beams with peeling dark paint. Tangled weatherbeaten electrical conduits clamped beneath it sagging heavily. A cascade of rainwater pours off the underside in beautiful backlit droplets."
+      }
+    ]
+  }
+}

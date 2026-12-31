@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 4.42 seconds into the target video, <Picture 2> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Single live action take over a woman's shoulder on a halted train in Tokyo. We look past her white earbud across a turbulent river at the blue glass tower on the opposite bank. A strong wind keeps blowing her short black hair away from her neck in soft gusts. Waves churn and whitecaps roll across the river throughout. The camera inches forward. The woman stares straight ahead. Storm clouds drift in the reflections on the glass. After a moment the windows of one floor of the distant tower suddenly shatter in quick succession across the entire width of the building. A narrow row of dark open rooms appears. Two small puffs of dust billow out of the corners. A scattering of tiny glass chips sparkles as the wind carries them up past the next floor. The building holds its shape. The intact rows of windows remain perfectly straight. Real time, natural light, realistic scale.
+
+overall_soundscape: Muted gust pushing against the window and a distant muffled ripping sound through thick glass, followed by the high tinkling hail of broken glass sweeping past the window. No voices. No dialogue.
+
+non_diegetic_music: N/A

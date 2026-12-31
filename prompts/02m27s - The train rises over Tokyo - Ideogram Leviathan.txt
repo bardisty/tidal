@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A much wider angle from a distance. Lift the entire rail bridge with the train still caught inside high into the air, completely detached from both banks. Show the huge distance to the flooded Tokyo cityscape hundreds of metres below it. The LEFT side of the train is raised. Camera low and far back.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Behind the train is a gargantuan jet black circular eclipse with a brilliant thin white-gold rim curving above the train. The top of the circle extends beyond the frame. Backlit clouds bend around the disk. The bridge with ragged, broken ends and dangling cables silhouetted against the radiant edge of the black hole."
+      },
+      {
+        "type": "obj",
+        "desc": "The entire lower third is the distant aerial view of central Tokyo beneath them, devastated by an unimaginable tide. Dense heaving torrents of sea spray, wreckage, dark earth and thousands of pieces of concrete arc UP into the sky off both banks. A long piece of elevated highway twisted up, towers uprooted and suspended in the mist. Layered and full of tiny recognizable details. Mostly dark charcoal shadows."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Keep the EXACT original shape and angle of the dark green steel truss bridge and the same silver Japanese commuter train with a single green stripe and dark windows nestled INSIDE it. Keep the red emergency light and broken powerlines. One connected structure. Dark and photorealistic."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "high_level_description": "Close-up of a Japanese railway signal at the far end of a dark green steel truss railway bridge across the river in Tokyo. A single tall black oval railway signal head occupies the right third of the composition, filling most of the frame height. A live-action Japanese film shot in the pouring rain at dark blue hour, a real Japanese commuter railway. No lettering. The signal head is in very sharp focus, surroundings are in soft focus.  Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+  "compositional_deconstruction": {
+    "background": "One single vintage black railway signal head with exactly THREE big deep circular light lenses in a vertical column under curved sun hoods. Top lamp OFF, middle OFF, bottom lamp shines a vivid bright RED through the rain. Wet weathered metal. Bolted to one galvanized post on side of railway. The signal faces us.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "Out of focus background, a dense bank of ordinary Tokyo apartment towers in cool slate grey mist. Vertical pinpricks of amber windows and red aviation lights, damp overcast charcoal grey evening sky. Unlit green steel riveted bridge truss girder diagonally across the edge of picture. Rail catenary wires. Japanese live action disaster feature. No roads, cars, people or trains visible."
+      },
+      {
+        "type": "obj",
+        "desc": "Long lens, shallow depth of field, silver streaks of real backlit rain blowing sideways. Atmospheric realism. Deep blue grey colors, rich blacks and clean shadows."
+      }
+    ]
+  }
+}

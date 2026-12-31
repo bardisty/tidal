@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A locked off camera on the bridge in Tokyo. High speed windblown rain pours steadily between us and the grey apartment blocks and drips from the green truss. Rain is clearly visible against the black metal. The physical railway signal stays absolutely fixed in the frame, sharp in focus the whole time. The existing red light in the bottom lens stays bright steady red. Other lenses dark. One little shiver of the wires in the wind, water drops rolling off the lens hoods, distant soft grey towers in the background completely still. No other action. Static camera, same tight telephoto framing, very shallow depth of field. Natural documentary photography, cold blue urban dusk, moody. One continuous shot. Photoreal live action. Natural motion blur, subtle grain. No cut, no captions.
+
+overall_soundscape: A short distant, low ominous tremor. A wet metal rattle, rain blowing in the wind and tight wires thrumming. No speech. Clean location audio.
+
+non_diegetic_music: N/A

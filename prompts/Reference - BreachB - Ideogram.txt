@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "One continuous live action film still from BEHIND the woman inside a battered Japanese commuter train. Move camera to just behind her LEFT shoulder looking towards a large right-side window. We see the back of her short dark bob and the shoulder of her beige trench coat at the far left, her right arm reaching to a vertical stainless steel pole. Her face is hidden.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Tense Japanese woman crouches and grips the vertical pole with one hand firmly, head bowed. The sleeve of the beige coat leads from her shoulder to the fist. Behind her the teal green vinyl bench leads down a dim empty train. Right half of frame is a close train window in steel frame, wet glass reflecting storm light. Directly outside is an immense wall of moving dark grey sea water flecked with white foam, almost against the glass."
+      },
+      {
+        "type": "obj",
+        "desc": "Filmed from one seat behind, wide spherical 28mm, extremely realistic dramatic still. Cold charcoal shadows, bone white storm sky. Suspended fine mist, dark and wet. Steel ceiling light fittings. No visible faces."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Japanese commuter carriage interior, chrome pole, green upholstery, close proximity to danger, restrained naturalistic film lighting."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Photoreal Japanese disaster film, a single continuous view at shoulder level BEHIND the same woman inside a stalled Japanese commuter train. Her short wet black bob and her beige trench coat shoulder fill the left edge, arm outstretched, fist clamped firmly on the vertical chrome pole. She ducks to brace for impact, face turned away. Outside the RIGHT window a colossal wall of dark sea water rushes in and blacks out the light. The right window instantly fractures under pressure and bursts violently INWARD. A heavy solid mass of dark churning river water punches through the right window across her arm, scattering tiny glass fragments. One jolt of the camera at contact. Her shoulder is driven hard to the left, her hand clings tightly to the pole, sleeve soaked and buffeted by the violent water. Foaming white spray and dense cold grey water completely overwhelm the camera lens, filling the ENTIRE final view with opaque swirling bubbles and turbulent water. Caught in the impact, brutally fast, real time. Tactile 28mm close documentary footage. Storm light, cold deep contrast. No cuts.
+
+overall_soundscape: Violent water impact, shattering glass, muffled rush of water under pressure. No voices.
+
+non_diegetic_music: N/A

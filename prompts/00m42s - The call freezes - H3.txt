@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One intimate first-person closeup from a seated passenger's perspective, looking directly across the aisle of an empty, stopped Japanese commuter train. Her left hand in the tan raincoat holds one slim phone upright, facing the camera squarely. The glass stays completely blank, pure solid pitch BLACK, unlit, free of symbols and reflections the entire time. A very slight natural drift of her wrist as she breathes, holding it steadily with the same relaxed grip. Her thumb stays on the left metal rim, all four corners remain visible. The whole phone stays centered, sharp, rigid and unobstructed. The long teal bench across from her stretches horizontally beneath the train windows. The train is stationary, the distant skyline stays absolutely fixed behind the same rain-streaked windows. Background remains softly out of focus. Quiet, locked camera and steady blue hour light. One continuous uncut naturalistic live-action shot, Japanese film, no titles or logos.
+
+overall_soundscape: Very soft rain and an idle carriage hum. Clean location sound only.
+
+non_diegetic_music: N/A

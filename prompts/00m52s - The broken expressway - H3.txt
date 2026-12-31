@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Violent gravitational disaster seen from the street looking up. An elevated expressway is being violently sucked UP into the bright circular eclipse high overhead. The snapped left and right ends of this massive concrete flyover bend upwards from the center like the opening of a drawbridge, then the decks rip free from the concrete piers, rising as enormous solid sections trailing tornadoes of dark concrete dust, rebar and debris. A huge sheet of windows shatters away from the glass tower at the left and thousands of glittering glass fragments stream vertically UPWARDS along the walls. Ripped street wires snap UP into the air. All loose material accelerates upwards into the sky. Small debris very close to lens flying upwards. The black disk remains perfectly round in the sky, sunlight glowing through clouds. Handheld low angle looking up, small pan upwards to follow the bridge, slight realistic vibration from a massive shockwave. Real time, very dynamic, no cuts. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: A high electric cable twangs and snaps, concrete cracks deeply then roars as the road is torn free, an immense rushing upward blast and thousands of shimmering sounds of shattered windows. No voices. No dialogue.
+
+non_diegetic_music: N/A

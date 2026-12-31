@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Beautiful intimate live action macro from above a wooden table. **For the first three seconds** everything rests calmly on the table while the camera glides very slowly forward. The light is soft and warm. The crayon drawing stays absolutely the same, in focus. At the midpoint of the shot, a deep tremor. Light shivers over the table and the room goes a little darker. Something astonishing happens: the real golden leaf very slowly lifts off the page, moving up towards the camera exposing the paper beneath, casting a moving soft shadow, and turns gently around its stem. Then a corner of the thin paper with the crayon drawing on it lifts by itself, rises and curves beautifully up toward the lens. Delicate weightless movement, the ink remains fixed and unchanged on the paper. At the end everything is floating and rising, the soft edge of the drawing goes out of focus as it approaches the camera. Keep the exact original wax drawing throughout. No writing. No hands in frame. A very quiet, tender and eerie cinematic passage. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: Silence in a warm room with a soft clock. A low distant shudder rattles the glass and thin paper rustles and crackles. No voices. No dialogue.
+
+non_diegetic_music: N/A

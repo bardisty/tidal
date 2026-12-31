@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Violent sudden impact on a train. In an instant the woman is thrown down and forward out of frame as the carriage crashes down, and the whole camera jolts HARD down towards the floor. Eyes shut, her hair whips up and dust flies everywhere. Lights suddenly black out. Darkness and airborne dust. She is unharmed. Start the action immediately. One continuous uncut naturalistic shot from a Japanese live-action drama. Real time photorealistic movement, natural motion blur, beautiful cinematic lighting, no titles or logos.
+
+overall_soundscape: Violent slam of metal and crunching of glass. No speech. Clean location sound only.
+
+non_diegetic_music: N/A

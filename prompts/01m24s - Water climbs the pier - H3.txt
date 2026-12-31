@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One continuous shot. Impossibly fast tide arriving. Fixed waterline camera right next to the rough concrete pier. The solid iron ladder stays in the same position. The heavy black body of water rises several feet in two seconds, silver white foam swallowing the lowest exposed iron rungs of the ladder in quick succession as it climbs. The heavy flow crashes against the immovable wet concrete, fans of fine bright spray racing UP. The coming surge is enormous. The top edge of the water advances up the picture, submerging the rungs. Same pier, same architecture, violently turbulent real river water shot on location under steel grey clouds. Live action IMAX detail, overcast silver light, heavy texture, single unbroken stationary shot.
+
+overall_soundscape: Loud roar of churning water and pressurized hiss of spray.
+
+non_diegetic_music: N/A

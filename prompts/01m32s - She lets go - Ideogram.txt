@@ -1,0 +1,32 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A different moment, the train has tilted. Retain the same framing and same woman but her hand now holds a single matte black smartphone instead of gripping the bar. Her eyes are looking DOWN at that phone, terrified. The phone and vertical pole are both prominently visible. Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Her left hand holds the black mobile phone, facing her. We see the back of the phone with a pair of tiny camera lenses just LEFT of the pole. The empty silver vertical grab pole is to the right of the phone."
+      },
+      {
+        "type": "obj",
+        "desc": "Cold deep shadows on the train, golden orange light spilling in through the right window, loose strands of hair across her face. Cold dark shadows, shallow focus."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "A Japanese woman in her early thirties, thoughtful face with a small mole on her left cheek, slightly messy chin-length black bob, delicate silver drop earring, white earbud and beige trench coat over a dark blouse."
+      },
+      {
+        "type": "obj",
+        "desc": "Preserve her identity very closely, her individual face, earbud, silver teardrop earring, short loose bob, tan coat over black blouse."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

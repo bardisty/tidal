@@ -1,0 +1,20 @@
+{
+  "high_level_description": "A truly frightening ultra wide live action helicopter photograph of a tidal catastrophe tearing apart Tokyo Bay. A colossal black hole hangs over the north bank. Looking across dense rooftops almost submerged in a great tilted sea. A still from serious live action Japanese disaster cinema, photorealistic location photography on a large format film camera with fine analog grain. Post-rain overcast Tokyo at dusk. Ink blue blacks, pewter concrete, warm ivory light through low atmospheric haze. Very natural, tactile materials, weathering and irregular detail, an ominous sense of immense scale. No graphic overlays or captions.",
+  "compositional_deconstruction": {
+    "background": "The vast curved bottom edge of the absolutely lightless black void is cropped by the top of the frame, taking up the upper third of the image, glowing white-gold along its very thin curving underside. White hot rim light through mile deep layers of volumetric smoke. Massive perspective over an asymmetric drowned Tokyo harbor.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "At left, extremely close to camera, half the broken facade of a dark glass waterfront office block, steel cables, whole floors and shattered panels being ripped off and dragged obliquely upward into the brilliant sky. Entire masonry fragments and glittering rubble of vastly different scales fill the air and recede for miles."
+      },
+      {
+        "type": "obj",
+        "desc": "A vast sloping continuous body of turbulent dark seawater with braided ivory foam racing from lower right toward upper left, climbing higher than the submerged tops of apartment buildings. The entire surface of the harbor inclines impossibly UP toward the incandescent black horizon. Tiny partly submerged red freighters and listing dock cranes reveal its monumental scale. No separate fountains or waterspouts."
+      },
+      {
+        "type": "obj",
+        "desc": "In the right distance, swaths of ruined Tokyo neighborhoods with a dozen immense structural fragments, rooftops and street grids already torn loose in an ascending avalanche of angular black silhouettes and grey-brown dust torn upward into the dark void."
+      }
+    ]
+  }
+}

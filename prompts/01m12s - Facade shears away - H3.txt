@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Gravity is reversed. An immense vertical torrent of shattered glass and dust shoots straight UP out of the lower building into the sky like a geyser. Starting immediately, an unstoppable invisible suction from above pulls the upper office tower rapidly UP and out through the top edge of frame as one solid block. With the force of a hurricane blowing vertically upward, thousands of tiny sparkling glass chips and pulverized concrete lift off the exposed offices of the LOWER block, streaming UP in fast moving columns. The entire lower ledge erupts into an enormous billowing cloud of backlit grey dust blasting straight UP in pursuit of the rising upper block. A dazzling curtain of sunlit dust and small glittering particles fills the space between the two halves, obscuring the torn edges. The bottom half of the tower is firmly planted, the straight rows of windows below the damage stay perfectly still. The top half recedes higher and higher, violently pulled up by the same unseen force. Extremely powerful upward movement continuously accelerating throughout the shot. Daylight filtering through the rising plumes of dust. Locked telephoto lens on the torn facade. One continuous photoreal disaster movie shot, fine optical detail, natural motion blur.
+
+overall_soundscape: Shrieking wind sucking glass skywards, deep thump, rushing concrete dust. No voices.
+
+non_diegetic_music: N/A

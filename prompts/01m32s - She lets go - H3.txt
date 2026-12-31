@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: In a Tokyo train losing gravity, the terrified woman is forced to let go of her phone to grab the pole. Single tight shot. At first she holds her single black phone in her left hand near the chrome pole, her fingers grip tightly. She is breathing hard, looking straight at her hand. Everything shudders. At one second she deliberately opens the fingers of her left hand. The black smartphone slips free and FLOATS UPWARD out of her fingers, drifting to the upper right while slowly tumbling, out of frame. We see clear separation between phone and fingers. The same now EMPTY left hand clutches the adjacent vertical silver pole and holds on for dear life. Her gaze follows the rising phone at right. Her other hand stays out of shot. Weightless strands of hair blow upward, reflected amber light from outside grazes her face, background is stationary. Intense real human fear, mouth closed, no melodrama. Natural handheld vibration. One continuous shot. Photoreal live action. Natural motion blur, subtle grain. No cut, no captions.
+
+overall_soundscape: Close strained breath into a gasp, a little click as the phone taps the pole, fingers catching metal, coat sleeve pulled tight. Very quiet wind. No speech. Clean location audio.
+
+non_diegetic_music: N/A

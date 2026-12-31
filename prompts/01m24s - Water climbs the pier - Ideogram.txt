@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Photograph a close detail of the lower right end of the same Tokyo bridge from just above water level showing a waveswept concrete pier. Tight telephoto view looking along its underside. The water is reaching the bridge.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Main subject in right third is a single huge rain-stained rough concrete bridge pier with a rusted vertical ladder of iron steps cast into it, rising out of the water to the underside of the bridge. Thick surge of near black water with streaks of silver foam is rising, churning around the bottom few rungs. Only five rungs are visible. Cold storm light shines through mist and splashes behind the pier."
+      },
+      {
+        "type": "obj",
+        "desc": "Across upper edge of photograph just a glimpse of dark riveted steel beam under the green bridge. Across the river the very bottom portions of ruined buildings, blurred behind sheets of spray. The camera is much too low to see the skyline or the train. Realistic tactile detail, cinematic and terrifying scale."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Same dark steel green paint and churning black water. 85mm lens. Live-action."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

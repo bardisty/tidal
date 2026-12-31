@@ -1,0 +1,24 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Retouch only one row of windows in the central blue tower in this live action Tokyo film still. Same lens, same composition, same moment four seconds later. The entire city is seen through a train window.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "A small explosion of window glass across ONE narrow horizontal seam in the exact center of the tower's visible facade. Halfway between the top of the image and the treetops, 12 rows above the street, a single row of ragged smashed windows and exposed steel support posts just visible through a dramatic burst of bright silver glass splinters and stone dust flying UP from those windows at both edges of the tower. Overcast sky and reflections of nearby buildings remain visible in the unbroken glass. Keep the shape of the building absolutely rigid."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Preserve the exact architecture, framing and scale of the original shot. Rigid vertical sides of the central glass tower and parallel straight horizontal floor slabs extending from edge to edge. All other buildings, the riverbank and trees, the white reflection across the glass, the choppy water, the green riveted girder on the right, the woman at the far left with her earbud and tan coat and the dark window sill stay in the same places."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Identical cool gray daylight, luminous cloud cover, photographic depth of field and subtle window reflections. Realistic distant scale and grain."
+      }
+    ]
+  }
+}

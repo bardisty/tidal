@@ -1,0 +1,24 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Correct the geography of the view through this train window. The camera is only ten meters over a very wide river on a low green bridge, looking gently UP at the high rise on the opposite bank. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Change ONLY THE VIEW through the glass. The lower quarter of the view through the glass shows steel grey choppy river water all the way across. The far bank, hundreds of meters away, is lined with a horizontal grey concrete retaining wall and trees, low Japanese city blocks and apartments. A high glass tower with thin pale horizontal mullions rises out of the dense riverside neighborhoods to just under the top of the frame. A thin plume of dust blowing UP from the tower near the lower floors. Show the tower from BELOW looking gently up. Stormy clouds above. No rooftops or high angle view. Scattered drops on the glass."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The inside of the train with the back of the woman on the far left and the green riveted girder on the right edge of the picture, framing the view."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

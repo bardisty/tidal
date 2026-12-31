@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Track the identical Japanese railway span while it is being drawn vertically between the crumbling waterfront buildings of Tokyo. It is just now at rooftop level, still far below the clouds, no longer touching the water. The camera travels with the span so we see the rooftops around it. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Move this exact detached train bridge to twenty stories above a devastated waterfront district. Far below the dangling cables is a gap full of dense rolling sea mist and the flooded river. Replace the sky behind the train with close, looming rain-blackened apartment block facades of different heights, hundreds of balconies, aerials, an urban canyon in ruins. We see the TOPS of these buildings against a bright band of ivory sky in the upper part of frame. On the right the corner of a very near building passes close to the lens at the edge of frame. A huge cloud of rising masonry rubble and window glass mixed with white spray surrounds the bridge. Some loose panels tumbling up past camera in foreground, different sizes and distances. Visceral and real."
+      },
+      {
+        "type": "obj",
+        "desc": "The water is FAR below the deck. Dark open air and concrete dust beneath the broken free end on the right. Show the dark smoked sky behind the city."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The exact train and bridge. Left end higher and right end lower, the bridge slanting down toward the right. Preserve the red light, silver train and green stripe behind lattice girders. Same lens and camera position relative to the bridge."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

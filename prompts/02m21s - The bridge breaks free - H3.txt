@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 3.00 seconds into the target video, <Picture 2> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Very fast vertical camera crane UP following the flood battered green railway truss bodily off the river. Immediately, the far bank drops DOWN out of view as the entire bridge lifts cleanly clear, torn free, dragging cables. A tall plume of white spindrift initially hides the far bank. Through gaps in the white spray we discover the enormous vertical grey wall of fixed apartment buildings which was there behind the mist all along. The camera rides up with the truss like a glass elevator. The horizontal rows of windows and cables slide DOWN the picture from the TOP edge. The dark apartment facade remains rigidly rooted and completely vertical. Almost no sky. Over the last second the truss clears the power lines with spray streaming up past the lens and a few loose bits of metal whipping up through the air. Keep the rigid straight green bridge and its one silver train and red emergency light sharp and centered. Same tilt throughout, left end higher. Photorealistic 35mm cinematography, telephoto compression. Gritty cool early evening. One unbroken natural speed shot.
+
+overall_soundscape: Wind, violent hiss of water and steel straining. No voices.
+
+non_diegetic_music: N/A

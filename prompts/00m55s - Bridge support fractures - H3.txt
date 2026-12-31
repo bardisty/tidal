@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One continuous tense handheld close-up under this bridge, no cuts. The same huge weathered dark green railway girder above, weighed down on the huge concrete pier. Camera creeps a little to the right and closer to where they meet. For a second everything is still apart from rain and water pouring off the metal. Then a violent short tremor and the black cables shake and swing. A new thin crack travels across the wet concrete from the existing fracture and pieces of the edge of the concrete pop loose, crumbling and spraying grit into the air. Rain glitters with the gold light from the left growing unnaturally hot. Real photography, huge weight and tension. One continuous uncut naturalistic shot from a Japanese live-action drama. Real time photorealistic movement, natural motion blur, beautiful cinematic lighting, no titles or logos.
+
+overall_soundscape: River water and drips, deep steel strain and sharp concrete cracking. No voices. Clean location sound only.
+
+non_diegetic_music: N/A

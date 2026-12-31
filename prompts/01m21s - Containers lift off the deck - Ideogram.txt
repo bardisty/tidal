@@ -1,0 +1,16 @@
+{
+  "high_level_description": "A terrifying moment captured on 35mm motion picture film in a live-action feature about gravity reversing in Tokyo Bay. Extreme storm at sea, giant dark waves breaking everywhere, spray tearing UPWARDS into the air. Deep blue black water with whitecaps. Photographic realism, breathtaking scale. Slate grey, charcoal black and dirty silver palette with muted warm backlight in the storm. High contrast, grainy, moody and dark. No text.",
+  "compositional_deconstruction": {
+    "background": "Miles of turbulent, foamy open sea between the ship and the distant faint skyline of Tokyo, far across the bay. The city is just a thin strip visible through a veil of rain on the horizon. Towering masses of storm cloud heave into a gigantic pitch black sky overhead. Pale amber light from a bright narrow break at the horizon backlights turbulent white spray. Dark fragments of loose wreckage suspended in the tempest.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "An enormous steel ocean-going container ship at the mercy of the storm. Whole ship in frame, dark navy blue hull with a dark red bottom. Left is the stern with a white bridge superstructure. Right is the sharp bow. Several tiers of dark red, grey and muted blue forty foot cargo containers. Telephoto shot from a rescue helicopter, slightly above the ship, showing a strip of wild, foaming open water behind it. Powerful diagonal composition. A titanic wave under the bow, the whole ship beginning to rear up to the right. A single rusty red container at a slight tilt and two blue ones appear weightless a few feet in the air, already lifting free of the uppermost tier of cargo with a little clear air visible underneath."
+      },
+      {
+        "type": "obj",
+        "desc": "Foreground is all roiling open sea in extreme turmoil, enormous dark waves and streaks of bright white foam, mass of white water erupting under the hull, thousands of backlit droplets rising like mist."
+      }
+    ]
+  }
+}

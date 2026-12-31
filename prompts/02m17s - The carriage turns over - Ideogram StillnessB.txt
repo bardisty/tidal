@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Photograph exactly the same shot of this woman and this overturned train. The air has cleared in the carriage after a violent flood. The power has failed. The clear, unobstructed view through the now empty aisle reveals the end wall of the carriage.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Replace the white ball of light and smoke in the very far end of the aisle at the centre with an intact closed grey train door in shadow. A tiny dim red emergency indicator above the end door. Clear dark aisle all the way to the door. No objects or people in the aisle. The rows of green seats stay overhead on the ceiling."
+      },
+      {
+        "type": "obj",
+        "desc": "Natural cold storm light from the windows, a little dim gold reflected along her cheek and her wet sleeve. Real photographic detail. One black smartphone on the wet surface just below her face stays clearly visible, screen facing up, dark glass, silver outline. Her hand beyond the phone is relaxed."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The train remains upside down and the only person is the same young Japanese woman lying on her side exactly as shown in the lower left half of the frame with her right arm stretched across the picture. Same delicate face with short wet black hair and visible single white earbud. Preserve her natural expression looking down at the black phone on the wet surface. Same soaked tan trench coat, scattered broken glass, detailed wet ceiling panels. Keep the exact camera angle, geometry and rails."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Show the effect of a gust of wind in this same photographic shot over the shoulder of a train passenger looking out across the river at a damaged tower in Tokyo.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "A gust from behind the woman has thrown the ends of her black bob upwards towards the right. Short windswept strands lift clear of the tan coat at the left edge. The dark surface of the river is churning, with wind-blown foam and short broken ripples."
+      },
+      {
+        "type": "obj",
+        "desc": "A thin wisp of stone dust and hundreds of tiny fragments of glass caught in the wind just above the row of broken windows. The individual pieces are glinting against the dark glass of the intact floors."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Exact same composition and perspective. The tower with its narrow band of shattered windows, every intact floor and its reflections, the skyline, the riverbank, the green steel beam, the window sill, the long light reflected in the window all stay in exactly the same positions. The same woman in the same coat has her back to us, her head in the same position at the extreme left with the white earbud visible."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Identical cool gray daylight, luminous cloud cover, photographic depth of field and subtle window reflections. Realistic distant scale and grain."
+      }
+    ]
+  }
+}

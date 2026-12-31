@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Rephotograph these exact shoes on the feet of a woman STANDING upright in the aisle of this train. Low floor-level camera, cinematic close up of just the feet and ankles.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Both legs are straight and vertical, parallel with the vertical metal grab pole on the right. Her lower legs enter straight DOWN through the TOP of the image directly above the heels. Her black trousers end at her bare ankles. She is standing with her weight evenly on the two soles, one foot slightly forward for balance, toes pointing right. No seated person."
+      },
+      {
+        "type": "obj",
+        "desc": "The shot looks along a dark wet grey train aisle, with green benches only very far away and out of focus, a chrome support pole on the far right. Remnants of warm light from the right windows scatter on flecks of water on the floor. Cold reflected light on black leather. Long lens, lifelike texture, still camera perpendicular to her ankles."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Keep the identical pair of black leather loafers in side view, with stitched seams, cropped black trousers, bare ankles, same cool shadows, reflections and matching color palette."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

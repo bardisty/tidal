@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One uninterrupted extreme slow motion close-up of the row of hanging triangle hand straps inside a still Japanese commuter train. An eerie gradual shift of gravity. Throughout the shot all the handles drift up and toward screen RIGHT in unison at a very slow, even pace. The entire action is filmed at high frame rate and played back in dreamy slow motion. The camera creeps almost imperceptibly closer. At first the taut black straps hang vertically. During the first second they barely begin to lean toward the right, only ten degrees. By two seconds they have glided halfway up, still moving at a gentle constant speed. The soft fluorescent light overhead flickers, then goes out, leaving blue window light. The handles keep rising through the third second until the straps are tilted 50 degrees to the right and very gently come to rest suspended in the air at that angle. Each strap rotates in a long smooth circular arc around its own fixed attachment point on the stainless rail. The whole row keeps exactly the same spacing. The solid ivory triangles are rigid and rotate with their straps. One fluid, continuous slow rise. Weightless, restrained, subtle, photoreal, naturalistic cinematography. Stationary rail, still carriage, no people or text.
+
+overall_soundscape: A low steady hum of the carriage, leather stretching very slowly, subtle dying whine of the light. No voices.
+
+non_diegetic_music: N/A

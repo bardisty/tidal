@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One still, intimate live-action wide shot of a damaged upside down Japanese commuter train. The camera is bolted to the carriage, completely stationary. The young Japanese woman in the soaked beige trench coat is held against the metal surface at the bottom of frame just as shown. Her face stays in its exact position, the corner of a faint exhausted smile, eyes gazing DOWN at the one phone lying next to her cheek. She gently closes her eyes once and breathes. The phone stays resting absolutely motionless with its black cracked glass screen facing the camera. A faint glimmer travels across the wet shards near her hand. Small ripples in the shallow water lap against the side of her sleeve. A soft amber light outside the broken left windows rises briefly, washes across the folds of her sleeve and dims, plunging the whole empty carriage into cool shadow. The rest of the carriage is totally still. Rigid architecture, the seats stay upside down along the top, the window frames and steel supports are fixed. Clear empty aisle, crisp reflections, completely clean air, intimate restrained performance. Camera locked down, no zoom, no panning, no dolly and no cuts.
+
+overall_soundscape: One soft breath and quiet wet glass ticking on the metal. No voices.
+
+non_diegetic_music: N/A

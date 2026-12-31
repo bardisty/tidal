@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Frightening point of view down through a Tokyo train window at a fast flooding river. The camera is locked looking steeply down, the water far below is MOVING very fast. A broad breaking wave of dark churning river water rolls across the entire view from top to bottom. Tidal bore flowing horizontally, an advancing continuous white foaming front as wide as the entire frame. The water level is rising perilously fast against the green metal girder on the right. Thick dirty water and driftwood fragments tumbling in the waves. Fleeting reflected golden light on the ripples. The foam races past below the windowsill, without reaching the window yet. Keep the window frame in place, no zoom. Photoreal documentary capture of a powerful flood. Cold, dark tones, real physical scale. One continuous shot. Photoreal live action. Natural motion blur, subtle grain. No cut, no captions.
+
+overall_soundscape: Muffled thunder of an immense flood indistinct through the window, a low metal groan and tiny window rattle. No speech. Clean location audio.
+
+non_diegetic_music: N/A

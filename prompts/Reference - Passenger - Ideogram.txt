@@ -1,0 +1,16 @@
+{
+  "high_level_description": "Intimate medium close up profile of a young Japanese woman sitting on a commuter train beside a rain-streaked window at blue hour, natural candid film still from a Japanese psychological thriller. Side view, camera at her eye level. Her downcast eyes are the point of focus. Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+  "compositional_deconstruction": {
+    "background": "Ordinary Tokyo commuter train interior, cool fluorescent ceiling lamps, blurred commuters in business attire and a row of white triangular hanging grips receding out of focus behind her to the left. Dark teal bench upholstery. Beautiful shallow focus.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "A Japanese woman in her early thirties, thoughtful face with a small mole on her left cheek, slightly messy chin-length black bob, delicate silver drop earring, white earbud and beige trench coat over a dark blouse. She occupies the left half of the frame turned to the right, seated by the window looking down at a black smartphone in her hands at bottom center. Loose hair strands against cheek. Natural skin pores, soft bounce from the screen, quiet neutral expression."
+      },
+      {
+        "type": "obj",
+        "desc": "A large train window fills right half, ghostly translucent reflection of her profile on the glass, distinct droplets and trails of rain and out of focus streaks of soft orange Tokyo city lights rushing past the train outside in the dark."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One uninterrupted close-up inside a stationary Tokyo commuter train. A tiny slow camera push towards her. At first her face is in cool dusk shadow. Her eyes track something above her to frame right and her chin lifts just a little. A brilliant beam of golden ORANGE light arriving from off camera right slowly sweeps across her cheek, catching her eyes and her silver earring. The warm glow builds until her whole face is bathed in amber. Her eyes widen in astonishment. She parts her lips with a small intake of breath. A few strands of her hair stir very gently. Her gaze holds on the impossible sight in the sky, up to screen right. A quiet, restrained reaction. She remains seated against the same continuous teal bench under the rain-streaked side window directly behind her. The window and bench remain fixed. The distant blurred skyline stays motionless. No one else in the carriage. A single uncut, photorealistic shot from a Japanese live action drama, natural human motion, no titles or logos.
+
+overall_soundscape: Inside a silent railcar, a faint low vibration, a metal hand grip softly squeaking above and one sharp intake of breath close by. No speech. Clean location sound only.
+
+non_diegetic_music: N/A

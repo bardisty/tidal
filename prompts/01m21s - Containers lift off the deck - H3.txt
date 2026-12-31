@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One continuous breathtaking live action shot of gravity reversing over a stormy bay. Right from the first frame the loose steel cargo containers are pulled vertically UP into the sky, accelerating higher and higher, steadily increasing the gap between them and the ship. Each box is rigid and rotates slowly from its own momentum as it floats skyward. They rise high above the ship and continue UP through the top of the frame. Other individual containers break free from the top tier in succession, following them skywards. Most cargo stays secured. At the same time, a massive rogue wave heaves the entire ship upwards, lifting the bow on the RIGHT into the air, exposing more and more of the dark red underside. The heavy hull pitches slowly and inexorably, still rising at the end. A huge burst of whitewater erupts beneath the bow. Wind tears the spray upwards in sheets. Enormous sense of weight, realistic inertia, photographic detail, natural motion blur, epic scale. Helicopter camera slowly pulling back, holding the whole ship in frame. There are miles of churning open water between the ship and the distant skyline. One unbroken take, no cut, no text.
+
+overall_soundscape: An immense metallic groan of twisting steel, a mighty ocean roar and wind. No voices.
+
+non_diegetic_music: N/A

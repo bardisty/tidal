@@ -1,0 +1,16 @@
+{
+  "high_level_description": "Still frame of a live action Japanese disaster feature film. Low handheld camera INSIDE a dark Tokyo commuter train looking along the aisle, wide angle 28mm lens, violently tilted horizon. Very frightened passengers bracing for impact. A storm of paper and dust in the air. Sharp focus in the middle ground. High contrast dramatic natural cinematography. Photographed on 35mm film with subtle grain, natural halation, slate blue shadows, warm tungsten highlights, impeccable atmospheric perspective, extraordinarily realistic. Edge-to-edge widescreen motion picture frame.",
+  "compositional_deconstruction": {
+    "background": "Authentic Tokyo suburban train interior, long deep TEAL green upholstered vinyl bench seats along the walls to the left and right, horizontal luggage rail and dangling ivory triangular grab handles. Dirty silver vertical poles. Power failure, overhead lights OFF, cold dark moody shadows. A blast of amber daylight through the right windows punches through an eerie haze of smoke. The windows glow opaque warm white, just dust outside.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "At left quite close to camera a terrified middle-aged Japanese male commuter in a white dress shirt and loose dark tie clutching a single vertical chrome stanchion for dear life. His body sliding off the bench, seen in three-quarter profile, he looks towards the window."
+      },
+      {
+        "type": "obj",
+        "desc": "Three more terrified adult Japanese passengers in dark business attire farther down the car silhouetted against the raking light, grabbing the bars and ducking instinctively. A discarded black briefcase and several loose sheets of paper suspended in mid air in the aisle."
+      }
+    ]
+  }
+}

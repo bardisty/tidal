@@ -1,0 +1,12 @@
+{
+  "high_level_description": "A close low angle looking up at the overhead passenger hand straps in an empty older Japanese electric train at rainy blue hour. Glimpsed almost broadside with just a little perspective, the rail runs diagonally from upper left down to upper right. An intimate live action still from a Japanese feature film, gentle contrast, very shallow focus, 50mm anamorphic lens, believable tactile detail, naturalistic moody light. No text, no graphics.",
+  "compositional_deconstruction": {
+    "background": "The interior is dim. A single warm white fluorescent light fixture softly glows on the gray metal ceiling above the rail and reflects on the grips. Along the bottom, a soft out-of-focus strip of rain-streaked windows with cool slate blue dusk outside. The compartment beyond is dark charcoal teal in shadow. No people.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "Four hanging hand grips with equal stretches of bare rail between them, all on the same tubular chrome rail. They are simple identical ivory rings with rounded triangular shape, hanging vertically from long slender dark straps with a short cream attachment. First triangle on the left is in sharp focus about one third of the picture height, the others recede toward the right at regular widely spaced intervals, the last one softly out of focus. A low angle, rain visible on the windows."
+      }
+    ]
+  }
+}

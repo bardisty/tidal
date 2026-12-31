@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: An astonishing low telephoto close shot across the rain-soaked rooftops of Tokyo, looking up at a massive pitch black circular hole swallowing the sun. Strong winds hurl dense billowing dark storm clouds across the brilliant backlit golden sky. They race across the disc and roll back as if pulled around it. A narrow looping stream of blazing gas arcs in a curve around the black hole. The black hole is perfectly round and grows menacingly, a white gold ring of impossible brightness flares around its rim. The clouds ripple and spiral around the black hole in the sky. Buildings remain absolutely stationary. Windblown mist, heavy rain catches the light. Camera slowly tilts up and pushes closer to the sky. Overwhelming luminous, realistic Japanese live action film. Photographed in the rain, rich dramatic 35mm film, physically realistic heavy structures in motion, natural motion blur, no graphic overlays or captions.
+
+overall_soundscape: Wind, spray and heavy rain around the bridge. Low distant mechanical stress. No voices.
+
+non_diegetic_music: N/A

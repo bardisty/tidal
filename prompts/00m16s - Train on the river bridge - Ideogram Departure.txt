@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "The same camera a few moments earlier, right before this train reaches the middle of the bridge. Overcast rainy blue dusk. Real telephoto rain photography, the train actually moving in the real world.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "The train is just arriving on the bridge from the left, its front cab only one quarter of the way across the frame. ONLY the leftmost quarter of the bridge contains part of a train. The rest of the bridge to the right is empty with open space between the steel braces and visible rails."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The real-world photojournalistic photography of Tokyo with deep perspective, atmospheric haze and millions of tiny city details, photorealistic water."
+      },
+      {
+        "type": "obj",
+        "desc": "Same exact camera and framing. The green steel bridge, sky, city, water, Tokyo tower and pier locations are perfectly preserved, including every brace."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

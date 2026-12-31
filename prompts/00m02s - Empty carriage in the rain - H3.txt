@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A quiet, slow, deliberate dolly down the aisle of this completely empty passenger car. This is the back of a moving local train at first light. Nothing and nobody in the aisle or on the green seats. The slightest side to side vibration of the suspension, soft sway of triangular straps. Blue rainy Tokyo apartment buildings slipping by naturally outside the right windows. Brief warm light slides over the stainless poles as we pass a gap. A still, contemplative, deeply cinematic opening to a drama. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: Quiet rhythmic wheel noise on wet rails and fluorescent light buzz, rain tapping on glass. No voices. No dialogue.
+
+non_diegetic_music: N/A

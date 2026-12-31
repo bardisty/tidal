@@ -1,0 +1,36 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Keep this exact closeup of the young woman lying still on her sleeve. Change only the effect of water on everything after seawater has just poured in. Her eyes are closed. She has just been washed over by a surge of water.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "She is soaked through. All her black hair is sopping wet in fine dark heavy strands stuck against her face and neck. Natural irregular drops of clear water beaded on her temple, cheek and jaw, fine specular highlights. Her tan trenchcoat has absorbed water in large darker patches, with wet folds, tiny wet grit on her sleeve. She is lying on a wet reflective dark surface in a derailed Japanese train. Distant out of focus emergency light. Candid cinematic movie still. Her face is unobscured and natural."
+      },
+      {
+        "type": "obj",
+        "desc": "A film of rippling water spread in a shallow puddle across the surface behind her and along her sleeve, catching the distant red light in small broken reflections. A scattering of small sharp wet clear safety glass chips caught in the light. No injuries or blood."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The exact same Japanese woman, individual facial features, moles, skin texture, white earbud, short black bob, silver earring, black shirt, tan coat. Preserve the position of every part of her body, the same camera and composition, cinematic lighting, realism and lens focus."
+      },
+      {
+        "type": "obj",
+        "desc": "Her eyes are closed. She has just been washed over by a surge of water."
+      },
+      {
+        "type": "obj",
+        "desc": "No other changes. Keep the light on her face and the red emergency lamp at the right of the frame. Same framing. The phone is out of frame."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

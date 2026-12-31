@@ -1,0 +1,36 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Photograph the woman in picture 1 sitting alone on the long window bench inside the Tokyo commuter train in picture 2. A new close-up looking ACROSS the carriage. Use picture 1 only for her appearance and expression. The train interior is entirely from picture 2. A single full-bleed frame from a live action Japanese film, at blue hour.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "The camera is on the bench opposite, pointing across the aisle. Behind her shoulders a narrow strip of dark teal bench back runs across the entire lower frame parallel to the window sill. The upper background is filled by the cool defocused rain-streaked glass behind her head."
+      },
+      {
+        "type": "obj",
+        "desc": "Her face left of centre fills most of the height of the image, three quarter view from slightly below her eye line. Looking just above camera to screen right, puzzled, lips barely parted. Her hands and phone are below frame. The ceiling lights have gone out, dim cool blue light reflected from the rain softly models her face."
+      },
+      {
+        "type": "obj",
+        "desc": "Head and shoulders, soft shallow focus. Outside the wet glass directly behind her, a blurred cold slate-blue sky above a broad river, distant indistinct skyline. Simple quiet background. No other people, no individual seat backs, no crosswise seats, no rows of seats, no text."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "The exact woman in picture 1, young Japanese mother, same face, tiny beauty marks on the cheek nearest camera, chin-length tousled black bob, one white wireless earbud and tiny silver drop earring visible at screen left, beige trench coat over a black blouse."
+      },
+      {
+        "type": "obj",
+        "desc": "The single continuous bench under the windows in picture 2, dark teal fabric with a narrow rounded top edge. The bench faces the aisle."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Photoreal 35mm cinematography, subtle film grain. Natural skin texture, luminous eyes, soft directional light, quiet blue shadows, restrained contrast."
+      }
+    ]
+  }
+}

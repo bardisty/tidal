@@ -1,0 +1,12 @@
+{
+  "high_level_description": "High angle looking straight down at a river through the rain-splattered SIDE WINDOW of a train fifteen meters above the churning water. Terrifying, immersive perspective, authentic candid photograph. Foreground edge of dark green industrial girder at right and silver window sill at lower left. Water twenty metres below. There is no sky, the camera is pointing down. Photographed on a real 35mm motion picture camera with a vintage anamorphic lens, fine soft natural grain. Almost black shadows, localized soft pools of light, high contrast with subtle halation, restrained cool slate color. A beautiful, tense frame from a contemporary live action Japanese thriller. Widescreen image fills the frame, no lettering.",
+  "compositional_deconstruction": {
+    "background": "Ferocious blue black and white waves and white foam, a vast vortex on the surface, mist, intense golden light reflected from the sky and broken into thousands of golden glints in the violent spray. A shaft of water is blasting UPWARD, catching the light. Water and spray fill the frame.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "On the far right, a glimpse of one diagonal dark steel truss girder. On the lower part of the transparent glass, rain drops. Sense of vertigo and stomach dropping, an incredible disaster film photo."
+      }
+    ]
+  }
+}

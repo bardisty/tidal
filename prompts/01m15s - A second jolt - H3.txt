@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 3.71 seconds into the target video, <Picture 2> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Inside the stranded Japanese commuter train in Tokyo, the same frightened young woman holding a black mobile phone. An intimate live action portrait, a single continuous shot. She watches something enormous breaking up high outside the window to her right. She recoils at a very sudden impact. She squeezes her eyes shut for an instant and instinctively ducks her head as a moving shadow wipes the amber light from her face. Her short black hair lifts and floats in the strong upward wind. She opens her eyes and lowers her gaze toward the phone still gripped in the same hand, knuckles white. Her lips part in silent disbelief. Phone stays in her hand. Remain on the same woman's face with the white earbud, tiny pendant earring and tan trench coat. Cool blue darkness replaces the last warm light across her face. Stationary carriage. Very real Japanese dramatic performance. No dialogue. No cuts.
+
+overall_soundscape: A heavy creak, metallic crack and muffled whump. Short intake of breath, no dialogue.
+
+non_diegetic_music: N/A

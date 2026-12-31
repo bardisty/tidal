@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Suddenly she sees something floating close in front of her. In the tilted train this woman holds onto the silver rail and looks urgently towards the RIGHT OF FRAME. Her gaze shoots to the right. She lets go with just ONE hand, stretching that free arm towards the camera at screen right, fingers open, desperate to reach for something out of shot, hanging on with the other hand. Eyes sharply focused on an object just out of reach. Her hair lifts, a few loose papers slowly drift up, heavy wind. Warm golden flickering reflection on the metal and in her eyes. Tense restrained emotion, no speaking. One continuous shot. Photoreal live action. Natural motion blur, subtle grain. No cut, no captions.
+
+overall_soundscape: Shaky breath, close palm slipping down a steel pole, cuff of trench coat, groaning steel. No speech. Clean location audio.
+
+non_diegetic_music: N/A

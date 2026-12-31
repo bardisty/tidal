@@ -1,0 +1,28 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "Photograph this same Japanese child at home a few seconds later from a different angle. A tender, quiet, naturalistic over-the-table closeup in a warmly lit Japanese home. Intimate live action drama at eye height, shallow depth of field, warm ungraded color, the house is completely peaceful. Shot on a real location in Tokyo with a 35 mm lens, large format live action disaster film. Wet steel with fine weathering, dramatic soft overcast lighting, glancing ivory edge light, subtle blue gray atmosphere, analog grain, softly glowing halation on specular edges. No lettering, no watermarks or graphic elements.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "Move the camera around to the left. The same little girl is on the RIGHT of the frame in three-quarter profile facing frame LEFT, the same small yellow hairclip is visible above her eyebrow. She looks down at a small black smartphone that is standing upright almost vertically in a cradle, screen turned away from us. Her gaze is fixed intently on this phone. Only the soft out of focus back of the phone shows in the left foreground. Both hands are out of frame, below the edge. Her mouth is closed and her expression shows a moment of gentle uncertainty. No posing, genuine concern. Very slight cool glow from the screen in her eyes."
+      },
+      {
+        "type": "obj",
+        "desc": "A warm shaded table lamp, bookshelf and soft curtains out of focus. Rich natural light. No additional people, no monitors, no rain, no damage, no text."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Precisely this girl, same facial structure, same age, straight dark little bob and short bangs, yellow star clip, the same yellow sweater with white crew-neck edge. The same quiet, warmly lit family home."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}

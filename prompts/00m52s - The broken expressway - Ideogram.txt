@@ -1,0 +1,16 @@
+{
+  "high_level_description": "An extreme low-angle wide shot looking almost straight up from a narrow Tokyo street between towers. A city being stripped upwards from the inside. IMAX scale, 18mm, full bleed. A terrifying frame from a realistic Japanese disaster feature, photographed on location on 65mm negative. Steel blue and charcoal shadows, a very pale, almost white amber shaft of dusk sunlight slicing through ocean spray and thick coastal fog. Photographic lens, deep layered perspective and natural texture. No lettering.",
+  "compositional_deconstruction": {
+    "background": "In the narrow strip of sky above, an immense perfectly circular black eclipse partly obscured by buildings, edged with curved ivory sunlight, lensing the clouds. The light is a terrifying thin crescent so bright the buildings are silhouetted against it.",
+    "elements": [
+      {
+        "type": "obj",
+        "desc": "Very near on the left, the wet dark gridded sheet glass facade of an office tower, shattering. On the right grimy Japanese apartment blocks with stacked balconies, transformers and a tangle of snapping wires. Rooftop antennae, twisted street lights and a suspended red traffic signal against the bright sky."
+      },
+      {
+        "type": "obj",
+        "desc": "In the middle of the street canyon, the entire underside of an enormous thick elevated concrete expressway deck, torn up and lifted into mid-air across the shot, still holding a few tiny cars, its rebar and broken pier trailing below it. Past its edge above us the sky is FULL of dark silhouettes of tumbling cars, broken slabs of asphalt, sheets of glass, and an infinity of tiny debris climbing into the light. Bright shafts through the dust."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: An intimate close shot of a quiet little girl sitting very still, apprehensively watching a phone just in front of her. Her gaze at first is down at the phone on the LEFT. A soft tremor runs through the room. The tungsten lamp behind her goes out. The little girl looks up from her phone at something rising just out of shot, following its motion with her eyes. Her head tilts up just a little and her eyes widen. Briefly the light of the phone on her worried face is all there is. Delicate still human acting, breath caught in her throat. Her dark hair is almost still. Keep THE YELLOW STAR HAIR CLIP secured in place on her bangs. No speaking. No additional people. Locked portrait of a real child. Very shallow focus. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: A faint wall clock, soft sound of a low vibration in a wooden house. A single quiet curious breath. No voices. No dialogue.
+
+non_diegetic_music: N/A

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: A massive ocean breaker is rushing horizontally straight at the camera. Low waterline view looking directly up a flooded Tokyo canal. The towering wave is dark, steep and heavy, with a ragged, curling lip of white foam. It rapidly overtakes the middle concrete pylon and splits around it, throwing a backlit fan of spray high into the air. The fine mist keeps drifting upward into the light. The two small red warning lights are bolted to the top of the foreground concrete pier on fixed rigid steel posts. They stay upright and perfectly still in the same spot as the wall of water approaches behind them. A huge surge blasts up the sides of each stationary pier, exploding into a towering mountain of whitewater that completely obscures the lights and surges right over our lens at the very end. Strong sense of unstoppable mass, dense turbulent foam, silvery backlit spray. The surrounding buildings and all their fixtures stay intact and stationary. Clear air above the canal. Nearly stationary low camera with a slight impact tremor. The orange gap of daylight between the two distant high rises stays centered. A single uncut live action disaster film shot, physically detailed natural light, restrained cold colors, 180 degree shutter, rapid continuous motion.
+
+overall_soundscape: A rising roar of incoming surf, a powerful impact of water against concrete, the rush of submersion. No voices.
+
+non_diegetic_music: N/A

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: One long sustained final shot of a disaster film, dark and hauntingly quiet. This one broken green railway truss with a silver train inside it flies away from us, accelerating UPWARD into a gigantic pitch black void. The truss is one solid slender angular dark rigid silhouette, shrinking rapidly with distance, still tilted right. A single pinpoint red lamp glows on the side. The lower rim of the massive black hole above it blazes with a fierce white hot light. The train rises higher and higher, crossing the thin white edge into absolute blackness, vanishing from sight. The camera TILTS UP AFTER IT, away from the earth and entirely into the void. The entire city passes out the bottom of the shot. The black hole fills the frame. Immense billows of white smoke full of brilliant shards of glass, huge mangled steel beams, ships, bridges and rooftops stream UP into the same black void with it at astonishing speed. Staggering scale. Finish staring into the darkness, fragments of debris dwindling into the distance. No other trains. Naturalistic large format photography, tragic silence. One uninterrupted take. Photoreal live action, cinematic natural light. Physical camera, organic motion blur. No captions or titles.
+
+overall_soundscape: An immense shudder of pressure dissipates into absolute silence. No voices. No dialogue.
+
+non_diegetic_music: N/A

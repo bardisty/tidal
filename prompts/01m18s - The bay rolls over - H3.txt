@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 3.71 seconds into the target video, <Picture 2> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: Extreme wide aerial above Tokyo Bay. A tidal bore is racing across the entire bay towards the near shore. The whole line of whitewater swells into a huge moving ridge of seawater. The ridge doubles in height and breaks over the docks and the decks of the red freighter at the center of the near shoreline. Thick white spray bursts UP and millions of dark fragments from the shattering glass tower in the left foreground fly rapidly UP out of frame. The horizon is tilted. The camera banks past the building toward the ship. Blocks of masonry, girders and panes of glass accelerate up toward the one enormous motionless black hole overhead. Rapid instability in the foreground, huge slower undertow everywhere below. Escalating chaos on a monumental scale. Real aerial photography, moody daylight. One continuous shot.
+
+overall_soundscape: Roaring storm of water mixed with the distant low groan of a thousand buildings tearing apart, a harsh wind rising. No voices. No dialogue.
+
+non_diegetic_music: N/A

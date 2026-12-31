@@ -1,0 +1,24 @@
+{
+  "instruction_caption": {
+    "high_level_instruction": "A camera very close under the same railway bridge moved much closer to the upper right corner of this same concrete pier, exactly where the fracture meets the steel girder. Isolate the 2-metre-wide connection. Oblique low angle.",
+    "content_change_instructions": [
+      {
+        "type": "obj",
+        "desc": "The concrete corner is beginning to crumble at a massive diagonal fracture with angry black cracks. Dark rusty tension rods and frayed cables emerge from the crumbling section where the concrete support meets the riveted steel. Tiny chips of stone and dust suspended near the fissure. The entire upper half is dark green steel, the lower half wet rough concrete. A glimpse of the orange maintenance light to the left. No water pouring."
+      }
+    ],
+    "content_that_stay_the_same": [
+      {
+        "type": "obj",
+        "desc": "Same cracked pier and massive damp riveted girder, the wires and same muted green lighting. The steel is resting tightly on top of the concrete, still fully in contact."
+      }
+    ],
+    "style_change_instructions": [],
+    "style_that_stay_the_same": [
+      {
+        "type": "style",
+        "desc": "Retain the distinctly photorealistic live-action Japanese cinematography, fine-grained skin textures and soft falloff of the lens."
+      }
+    ]
+  }
+}
